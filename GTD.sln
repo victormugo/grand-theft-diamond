@@ -1,0 +1,51 @@
+Microsoft Visual Studio Solution File, Format Version 11.00
+# Visual Studio 2008
+
+Project("{6C04E3A1-296E-0C75-FC5F-0B89FE59C3E8}") = "GTD", "Assembly-CSharp-firstpass.csproj", "{ABE29874-12C6-993B-82FC-74BA48BC7CD4}"
+EndProject
+Project("{6C04E3A1-296E-0C75-FC5F-0B89FE59C3E8}") = "GTD", "Assembly-CSharp.csproj", "{DC77F7C8-9FE0-6350-0C93-39968ECE0CEA}"
+EndProject
+Project("{6C04E3A1-296E-0C75-FC5F-0B89FE59C3E8}") = "GTD", "Assembly-CSharp-Editor.csproj", "{A34995A2-960E-8074-527E-23BD43078A59}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{ABE29874-12C6-993B-82FC-74BA48BC7CD4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{ABE29874-12C6-993B-82FC-74BA48BC7CD4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{ABE29874-12C6-993B-82FC-74BA48BC7CD4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{ABE29874-12C6-993B-82FC-74BA48BC7CD4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{DC77F7C8-9FE0-6350-0C93-39968ECE0CEA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DC77F7C8-9FE0-6350-0C93-39968ECE0CEA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DC77F7C8-9FE0-6350-0C93-39968ECE0CEA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DC77F7C8-9FE0-6350-0C93-39968ECE0CEA}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A34995A2-960E-8074-527E-23BD43078A59}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A34995A2-960E-8074-527E-23BD43078A59}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A34995A2-960E-8074-527E-23BD43078A59}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A34995A2-960E-8074-527E-23BD43078A59}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+																																																																																																																									GlobalSection(MonoDevelopProperties) = preSolution
+		StartupItem = Assembly-CSharp.csproj
+		Policies = $0
+		$0.TextStylePolicy = $1
+		$1.inheritsSet = null
+		$1.scope = text/x-csharp
+		$0.CSharpFormattingPolicy = $2
+		$2.inheritsSet = Mono
+		$2.inheritsScope = text/x-csharp
+		$2.scope = text/x-csharp
+		$0.TextStylePolicy = $3
+		$3.FileWidth = 120
+		$3.TabWidth = 4
+		$3.EolMarker = Unix
+		$3.inheritsSet = Mono
+		$3.inheritsScope = text/plain
+		$3.scope = text/plain
+	EndGlobalSection
+
+EndGlobal

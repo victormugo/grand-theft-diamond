@@ -1,0 +1,212 @@
+fileFormatVersion: 2
+guid: 59fa7f88c616ddf4c975dd196f470609
+TextureImporter:
+  fileIDToRecycleName:
+    21300000: mano_izquierda
+    21300002: mano_derecha
+    21300004: cuerpo
+    21300006: diamante
+    21300008: monedas
+    21300010: bate
+    21300012: pierna_izquierda
+    21300014: bloquecorto
+    21300016: pie_izquierdo
+    21300018: tronco
+    21300020: pie_derecho
+    21300022: pierna_derecha
+    21300024: cabeza
+    21300026: bloquemediano
+    21300028: bloquelargo
+  serializedVersion: 2
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    linearTexture: 0
+    correctGamma: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: .25
+    normalMapFilter: 0
+  isReadable: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 0
+  seamlessCubemap: 0
+  textureFormat: -3
+  maxTextureSize: 1024
+  textureSettings:
+    filterMode: -1
+    aniso: 1
+    mipBias: -1
+    wrapMode: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: .5, y: .5}
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spritePixelsToUnits: 100
+  alphaIsTransparency: 1
+  textureType: 8
+  buildTargetSettings: []
+  spriteSheet:
+    sprites:
+    - name: mano_izquierda
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 209
+        width: 36
+        height: 24
+      alignment: 4
+      pivot: {x: 0, y: .5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+    - name: mano_derecha
+      rect:
+        serializedVersion: 2
+        x: 484
+        y: 155
+        width: 42
+        height: 82
+      alignment: 9
+      pivot: {x: .845094204, y: .667917788}
+      border: {x: 0, y: 0, z: 0, w: 0}
+    - name: cuerpo
+      rect:
+        serializedVersion: 2
+        x: 572
+        y: 134
+        width: 54
+        height: 102
+      alignment: 9
+      pivot: {x: .218172431, y: .478685111}
+      border: {x: 0, y: 0, z: 0, w: 0}
+    - name: diamante
+      rect:
+        serializedVersion: 2
+        x: 682
+        y: 188
+        width: 46
+        height: 48
+      alignment: 0
+      pivot: {x: .5, y: .5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+    - name: monedas
+      rect:
+        serializedVersion: 2
+        x: 792
+        y: 177
+        width: 23
+        height: 39
+      alignment: 0
+      pivot: {x: .5, y: .5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+    - name: bate
+      rect:
+        serializedVersion: 2
+        x: 859
+        y: 164
+        width: 73
+        height: 68
+      alignment: 0
+      pivot: {x: .5, y: .5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+    - name: pierna_izquierda
+      rect:
+        serializedVersion: 2
+        x: 943
+        y: 164
+        width: 28
+        height: 78
+      alignment: 9
+      pivot: {x: .655290902, y: .834476352}
+      border: {x: 0, y: 0, z: 0, w: 0}
+    - name: bloquecorto
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 142
+        width: 450
+        height: 60
+      alignment: 0
+      pivot: {x: .5, y: .5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+    - name: pie_izquierdo
+      rect:
+        serializedVersion: 2
+        x: 671
+        y: 109
+        width: 52
+        height: 23
+      alignment: 9
+      pivot: {x: .179459795, y: .752068579}
+      border: {x: 0, y: 0, z: 0, w: 0}
+    - name: tronco
+      rect:
+        serializedVersion: 2
+        x: 762
+        y: 97
+        width: 55
+        height: 16
+      alignment: 0
+      pivot: {x: .5, y: .5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+    - name: pie_derecho
+      rect:
+        serializedVersion: 2
+        x: 843
+        y: 108
+        width: 56
+        height: 27
+      alignment: 9
+      pivot: {x: .21529606, y: .76840663}
+      border: {x: 0, y: 0, z: 0, w: 0}
+    - name: pierna_derecha
+      rect:
+        serializedVersion: 2
+        x: 731
+        y: 155
+        width: 39
+        height: 85
+      alignment: 9
+      pivot: {x: .361961722, y: .879604161}
+      border: {x: 0, y: 0, z: 0, w: 0}
+    - name: cabeza
+      rect:
+        serializedVersion: 2
+        x: 897
+        y: 12
+        width: 119
+        height: 103
+      alignment: 0
+      pivot: {x: .5, y: .5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+    - name: bloquemediano
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 72
+        width: 651
+        height: 61
+      alignment: 0
+      pivot: {x: .5, y: .5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+    - name: bloquelargo
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 8
+        width: 849
+        height: 59
+      alignment: 0
+      pivot: {x: .5, y: .5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+  spritePackingTag: 
+  userData: 
